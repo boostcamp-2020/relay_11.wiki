@@ -1,7 +1,6 @@
 ## 프로젝트
 - [🏠 Home](https://github.com/boostcamp-2020/relay_11/wiki)
 - [🛠 백엔드 개발 규칙](https://github.com/boostcamp-2020/relay_11/wiki/%F0%9F%9B%A0-%EB%B0%B1%EC%97%94%EB%93%9C-%EA%B0%9C%EB%B0%9C-%EA%B7%9C%EC%B9%99)
-## 회의록
 ## Week2
 - [👷 역할](https://github.com/boostcamp-2020/relay_11/wiki/%5Bweek2%5D-%F0%9F%91%B7-%EC%97%AD%ED%95%A0)
 - [비속어 filtering API](https://github.com/boostcamp-2020/relay_11/wiki/%5Bweek2%5D-%EB%B9%84%EC%86%8D%EC%96%B4-filtering-API)
