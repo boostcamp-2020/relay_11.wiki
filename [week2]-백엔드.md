@@ -1,5 +1,18 @@
 ## 진행 상황
 
+|      | 진행 상황                                                    |
+| ---- | ------------------------------------------------------------ |
+| ✅    | Typescript 설정 → 엄격한 타입 검사를 한다.                   |
+| ✅    | Eslint 설정 완료 → airbnb-typescript 스타일                  |
+| ✅    | commit 할 때, 린트 규칙 강제 → 동일한 코드 형식을 갖는다.    |
+| ✅    | npm run start → ts-node 로 어플리케이션 실행                 |
+| ✅    | npm run dev → ts-node-dev 로 바뀐 파일이 있으면 자동으로 respawn 한다. |
+| ✅    | Docker-compose 설정 → 도커를 통한 편리한 데이터베이스 관리   |
+| ✅    | TypeORM 설정 → 로컬 디비 접근 가능                           |
+| ❌    | School API                                                   |
+| ❌    | EnrollYear API                                               |
+| ❌    | Post API                                                     |
+
 
 
 ## 기술 스택 및 라이브러리
