@@ -11,7 +11,7 @@
 | ✅    | TypeORM 설정 → 로컬 디비 접근 가능                           |
 | ❌    | School API                                                   |
 | ❌    | EnrollYear API                                               |
-| ❌    | Post API                                                     |
+| ✅    | Post API                                                     |
 
 
 
