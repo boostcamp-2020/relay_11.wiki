@@ -1,4 +1,6 @@
-## [백엔드 README](https://github.com/boostcamp-2020/relay_11/blob/master/server/README.md)
+## 백엔드 README
+
+[백엔드 README 바로가기](https://github.com/boostcamp-2020/relay_11/blob/master/server/README.md)
 
 ## 진행 상황
 
