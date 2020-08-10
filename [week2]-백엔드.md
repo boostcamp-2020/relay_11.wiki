@@ -1,3 +1,5 @@
+## [백엔드 README](https://github.com/boostcamp-2020/relay_11/blob/master/server/README.md)
+
 ## 진행 상황
 
 |      | 진행 상황                                                    |
